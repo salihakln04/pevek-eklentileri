@@ -1,0 +1,20 @@
+{
+  "builtAt": "2026-12-15T00:04:14.255Z",
+  "repo": "salihakln04/pevek-eklentileri",
+  "sites": 10,
+  "bundles": 0,
+  "cloudstreamModules": [
+    "CizgiMax",
+    "CizgiVeDizi",
+    "Hdfilmcehennemi",
+    "Dizipal",
+    "Filmdozu",
+    "FullHDFilm",
+    "FullHDFilmizlesene",
+    "HdFilmDiziIzle",
+    "Selcukflix",
+    "Trdiziizle"
+  ],
+  "nuvioProviders": 10,
+  "errors": []
+}

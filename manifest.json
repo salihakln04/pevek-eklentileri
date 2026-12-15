@@ -1,0 +1,225 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "version": "2026.12.15",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "salihakln04",
+  "scrapers": [
+    {
+      "id": "cizgimax",
+      "name": "ÇizgiMax",
+      "description": "cizgimax.online — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cizgimax.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cizgivedizi",
+      "name": "Çizgi ve Dizi",
+      "description": "cizgivedizi.net — Pêvek ile üretildi",
+      "version": "12.0.2",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cizgivedizi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cizgivedizi2",
+      "name": "hdfilmcehennemi",
+      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi",
+      "version": "12.0.3",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cizgivedizi2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "dizipal",
+      "name": "Dizipal",
+      "description": "dizipalorjinal31.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizipal.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizipalorjinal31.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmdozu",
+      "name": "Filmdozu",
+      "description": "filmdozu.net — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmdozu.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmdozu.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullhdfilm",
+      "name": "Full HD Film",
+      "description": "fullhdfilm.org — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fullhdfilm.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullhdfilm.org&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullhdfilmizlesene",
+      "name": "FullHDFilmizlesene",
+      "description": "fullhdfilmizlesene.now — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fullhdfilmizlesene.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hdfilmdiziizle",
+      "name": "Hd Film Dizi izle",
+      "description": "hdfilmdiziizle.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmdiziizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmdiziizle.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "selcukflix",
+      "name": "Selcukflix",
+      "description": "selcukflix.app — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/selcukflix.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "trdiziizle",
+      "name": "Trdiziizle",
+      "description": "trdiziizle.tv — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "salihakln04",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/trdiziizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
