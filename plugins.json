@@ -1,1 +1,211 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
+        "fileHash": "sha256-19ca5fdad5c8b3cbb899fe01a9bfaea333b8afe2f7d8e1f4c3d99fd59b433c52",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132715,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "CizgiMax",
+        "description": "\u00c7izgiMax (cizgimax.online) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/CizgiMax.cs3",
+        "name": "CizgiMax"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=128",
+        "fileHash": "sha256-3cb2630c5354a9c344d5f5d8b055048f0188b49bce6d60ad5ebfad324fb54644",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132547,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 12002,
+        "internalName": "CizgiVeDizi",
+        "description": "\u00c7izgi ve Dizi (cizgivedizi.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/CizgiVeDizi.cs3",
+        "name": "CizgiVeDizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipalorjinal31.com&sz=128",
+        "fileHash": "sha256-2f79766cb4a65e03e4c40d0a07b6b5ef3c927620f7fe8b962960cabe92ce50c0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132610,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Dizipal",
+        "description": "Dizipal (dizipalorjinal31.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/Dizipal.cs3",
+        "name": "Dizipal"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmdozu.net&sz=128",
+        "fileHash": "sha256-c6043ffb15f2967f7a21e38135d8a2515e8455a406ac7ac9adca2938a2523e59",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132763,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Filmdozu",
+        "description": "Filmdozu (filmdozu.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/Filmdozu.cs3",
+        "name": "Filmdozu"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilm.org&sz=128",
+        "fileHash": "sha256-c8087be05a6441a73c13dfe585ec1cd9f3edeb5161c5b3bc03e1252d81c6af7c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132602,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FullHDFilm",
+        "description": "Full HD Film (fullhdfilm.org) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/FullHDFilm.cs3",
+        "name": "FullHDFilm"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+        "fileHash": "sha256-0849389182a11b84332e1cdcd187de176b8579e535e75954492d62d5db1586da",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132603,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FullHDFilmizlesene",
+        "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
+        "name": "FullHDFilmizlesene"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-bc106ce9924aa9055d12f4ad94630978adcd1aacb9fd7d44b4682b0bb166f812",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132774,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 12003,
+        "internalName": "Hdfilmcehennemi",
+        "description": "hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/Hdfilmcehennemi.cs3",
+        "name": "Hdfilmcehennemi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmdiziizle.com&sz=128",
+        "fileHash": "sha256-8c5f411ef0be91186ce84163e5fd059b9608557ed5a42604ed98f995a7258523",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132874,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "HdFilmDiziIzle",
+        "description": "Hd Film Dizi izle (hdfilmdiziizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/HdFilmDiziIzle.cs3",
+        "name": "HdFilmDiziIzle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+        "fileHash": "sha256-3d5bbb5be6452acfa1f8c72dfc8f5fbb85e48f206745d2ad756ab9c8531873a8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132197,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Selcukflix",
+        "description": "Selcukflix (selcukflix.app) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/Selcukflix.cs3",
+        "name": "Selcukflix"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
+        "fileHash": "sha256-d826b77325da98b7831921720c1f4a6e2709488d005d79fc6750391cb6159354",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/salihakln04/pevek-eklentileri",
+        "fileSize": 132392,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "salihakln04"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Trdiziizle",
+        "description": "Trdiziizle (trdiziizle.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/salihakln04/pevek-eklentileri/builds/Trdiziizle.cs3",
+        "name": "Trdiziizle"
+    }
+]
